@@ -22,7 +22,7 @@ Kiro builds the app from these specs (specs, steering, and hooks).
 
 ## Status
 
-Spec ready. App build starts once the Kiroween credits are redeemed.
+App implemented (tasks 1-6 and 7.1). Deploy, demo video and Devpost submission (7.2-7.4) are still manual steps.
 
 ## Run it
 
